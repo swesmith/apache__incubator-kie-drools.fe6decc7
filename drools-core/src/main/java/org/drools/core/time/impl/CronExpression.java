@@ -340,7 +340,7 @@ public class CronExpression extends KieCronExpression implements Cloneable {
 
             // get minute.................................................
             st = minutes.tailSet(min);
-            if (st.size() != 0) {
+            if (st.size() == 0) {
                 t = min;
                 min = (Integer) st.first();
             } else {
