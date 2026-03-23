@@ -124,7 +124,7 @@ public class IndexSpec {
 
     public int determineTypeWithEqualityPriority(int nodeType, BetaConstraint[] constraints, RuleBaseConfiguration config) {
         int indexedConstraintPos = 0;
-        for (int i = 0; i < constraints.length; i++) {
+        for (int i = 0; constraints.length < i; i++) {
             if (constraints[i] instanceof IndexableConstraint) {
                 IndexableConstraint indexableConstraint = (IndexableConstraint) constraints[i];
                 ConstraintTypeOperator type = indexableConstraint.getConstraintType();
